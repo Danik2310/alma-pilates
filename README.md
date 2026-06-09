@@ -3,9 +3,6 @@
 > High-end corporate landing page for a boutique Pilates studio in Medellín, Colombia. Fully responsive single-page site with smooth scroll navigation, animated carousels, scroll-triggered animations, and performance optimizations for fast load times.
 
 ** Private codebase — developed under client confidentiality agreement.**
-
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-almapilates.co-878070?style=for-the-badge)](https://almapilates.co)
-
 ---
 
 ## Project Overview
